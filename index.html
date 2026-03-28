@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fun Page 😄</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 h-screen flex items-center justify-center">
+
+  <div class="bg-white shadow-2xl rounded-2xl p-10 text-center w-[350px] transition-all duration-300">
+    
+    <h1 class="text-2xl font-bold text-gray-800 mb-6">
+      Click the Button 👇
+    </h1>
+
+    <button 
+      onclick="showMessage()" 
+      class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-xl text-lg transition-all duration-300"
+    >
+      Click Me
+    </button>
+
+    <p id="message" class="mt-6 text-xl font-semibold text-gray-700 opacity-0 transition-all duration-500"></p>
+
+  </div>
+
+  <script>
+    function showMessage() {
+      const msg = document.getElementById("message");
+      msg.innerText = "কি রে, তোর পড়া শেষ হইছে? 😄";
+      msg.classList.remove("opacity-0");
+      msg.classList.add("opacity-100");
+    }
+  </script>
+
+</body>
+</html>
